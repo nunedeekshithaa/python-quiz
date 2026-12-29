@@ -1,0 +1,12 @@
+Which keyword is used to define a function in Python?|def
+Which function is used to display output?|print,print()
+Which data type stores True or False?|bool,boolean
+Which symbol starts a comment in Python?|#,hash
+Which data type stores key-value pairs?|dict,dictionary
+Which function returns the number of items in a list?|len,len()
+Which keyword is used to exit a loop early?|break
+Which list method adds an item to the end?|append,append()
+What is the index of the first item in a list?|0,zero
+What is the output of 7 // 2?|3
+Which function reads input from the user?|input,input()
+Are tuples mutable or immutable?|immutable
